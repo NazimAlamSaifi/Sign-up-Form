@@ -1,4 +1,3 @@
-/* Reset */
 body, h1, h2, p, form, input, label, button {
   margin: 0;
   padding: 0;
@@ -10,13 +9,11 @@ body {
   background-color: #f4f4f4;
 }
 
-/* Layout */
 .container {
   display: flex;
   min-height: 100vh;
 }
 
-/* Sidebar with background */
 .sidebar {
   flex: 1;
   background-image: url('assets/photo-1585202900225-6d3ac20a6962.jpg');
@@ -27,9 +24,8 @@ body {
   justify-content: center;
 }
 
-/* Logo box with semi-transparent background */
 .logo-box {
-  background-color: rgba(0, 0, 0, 0.6); /* dark semi-transparent overlay */
+  background-color: rgba(0, 0, 0, 0.6); 
   padding: 2rem;
   border-radius: 8px;
   text-align: center;
@@ -72,32 +68,28 @@ label {
   font-weight: bold;
 }
 
-/* Default input style */
 input {
   padding: 0.5rem;
   margin-top: 0.5rem;
-  border: 1px solid #E5E7EB; /* light border */
+  border: 1px solid #E5E7EB; 
   border-radius: 4px;
   transition: all 0.2s ease-in-out;
 }
 
-/* Focused input */
 input:focus {
-  border: 1px solid #2563EB; /* blue border */
-  box-shadow: 0 0 4px rgba(37, 99, 235, 0.5); /* subtle blue glow */
+  border: 1px solid #2563EB;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.5); 
   outline: none;
 }
 
-/* Invalid input */
 input:invalid {
   border: 1px solid red;
 }
 
-/* Button */
 button {
   margin-top: 1.5rem;
   padding: 0.75rem;
-  background-color: #596D48; /* chosen tone */
+  background-color: #596D48; 
   color: white;
   border: none;
   border-radius: 4px;
@@ -106,7 +98,7 @@ button {
 }
 
 button:hover {
-  background-color: #4a5a3a; /* slightly darker on hover */
+  background-color: #4a5a3a; 
 }
 
 .login-text {
